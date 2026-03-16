@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Formula Calculator</title>
+</head>
+<body>
+
+  <label for="inputVal">Enter a number:</label>
+  <input type="number" id="inputVal" placeholder="e.g. 5" oninput="calculate()">
+
+  <p>Result: <span id="output">—</span></p>
+
+  <script>
+    function calculate() {
+      const x = parseFloat(document.getElementById("inputVal").value);
+      const result = x * x + 2 * x + 1; // your formula: x² + 2x + 1
+      document.getElementById("output").textContent = isNaN(result) ? "—" : result;
+    }
+  </script>
+
+</body>
+</html>
