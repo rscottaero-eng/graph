@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Load Plotly.js from CDN -->
+    <script src="https://cdn.plot.ly"></script>
+</head>
+<body>
+    <div id="myPlot" style="width:100%;max-width:700px"></div>
+
+    <script>
+        const xArray = [50, 60, 70, 80, 90, 100];
+        const yArray = [7, 8, 8, 9, 9, 9];
+
+        const data = [{
+          x: xArray,
+          y: yArray,
+          mode: "lines"
+        }];
+
+        const layout = {title: "Simple Line Chart"};
+
+        Plotly.newPlot("myPlot", data, layout);
+    </script>
+</body>
+</html>
