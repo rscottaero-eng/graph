@@ -1,0 +1,49 @@
+
+if (window.dash_clientside) {
+    for (const [namespace, val] of Object.entries(window.dash_clientside)) {
+        if (!['set_props', 'clean_url'].includes(namespace) && !namespace.startsWith('_dashprivate__dashprivate_')) {
+            delete window.dash_clientside[namespace]
+            window.dash_clientside['_dashprivate__dashprivate_d41d8cd98f00b204e9800998ecf8427e__' + namespace] = val
+        }
+    }
+}
+
+
+if (window.dash_clientside) {
+    for (const [namespace, val] of Object.entries(window.dash_clientside)) {
+        if (!['set_props', 'clean_url'].includes(namespace) && !namespace.startsWith('_dashprivate__dashprivate_')) {
+            delete window.dash_clientside[namespace]
+            window.dash_clientside['_dashprivate__dashprivate_d41d8cd98f00b204e9800998ecf8427e__' + namespace] = val
+        }
+    }
+}
+
+
+if (window.dash_clientside) {
+    for (const [namespace, val] of Object.entries(window.dash_clientside)) {
+        if (!['set_props', 'clean_url'].includes(namespace) && !namespace.startsWith('_dashprivate__dashprivate_')) {
+            delete window.dash_clientside[namespace]
+            window.dash_clientside['_dashprivate__dashprivate_d41d8cd98f00b204e9800998ecf8427e__' + namespace] = val
+        }
+    }
+}
+
+
+if (window.dash_clientside) {
+    for (const [namespace, val] of Object.entries(window.dash_clientside)) {
+        if (!['set_props', 'clean_url'].includes(namespace) && !namespace.startsWith('_dashprivate__dashprivate_')) {
+            delete window.dash_clientside[namespace]
+            window.dash_clientside['_dashprivate__dashprivate_d41d8cd98f00b204e9800998ecf8427e__' + namespace] = val
+        }
+    }
+}
+
+
+if (window.dash_clientside) {
+    for (const [namespace, val] of Object.entries(window.dash_clientside)) {
+        if (!['set_props', 'clean_url'].includes(namespace) && !namespace.startsWith('_dashprivate__dashprivate_')) {
+            delete window.dash_clientside[namespace]
+            window.dash_clientside['_dashprivate__dashprivate_d41d8cd98f00b204e9800998ecf8427e__' + namespace] = val
+        }
+    }
+}
